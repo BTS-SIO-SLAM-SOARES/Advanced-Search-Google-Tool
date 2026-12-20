@@ -1,16 +1,15 @@
-# Welcome to the Advanced Search Google Tool project!
-![](https://github.com/NEVARLeVrai/Advanced-Search-Google-Tool/blob/main/icons/Advanced-Search-Google-Tool250x250.png)
-# Advanced Search Google Tool!
-Advanced Search Google Tool is a powerful application designed to facilitate advanced searching techniques across the web. Developed using VB.NET forms, this tool provides users with the ability to harness the full potential of search engines, particularly Google, using advanced search operators.
+# Advanced Search Google Tool
 
-# Features implemented
-- **Advanced Search Operators:** The tool leverages advanced search operators such as "intitle:", "inurl:", "filetype:", etc., enabling users to perform precise searches tailored to their specific requirements.
-- **Customizable Queries:** Users can input their desired search queries along with advanced operators to narrow down search results and retrieve highly relevant information.
-- **Search Result Preview:** The tool provides a preview of search results, allowing users to quickly assess the relevance of each result before accessing the full content.
-- **User-Friendly Interface:** Developed with VB.NET forms, the tool offers a user-friendly interface with intuitive controls, making it easy for users to input search queries and navigate through search results.
+![Advanced Search Google Tool icon](icons/Advanced-Search-Google-Tool250x250.png)
 
-# Legal and Ethical Considerations
-It's important to emphasize that the Search Hack Tool should be used responsibly and ethically. Users must ensure compliance with all applicable laws and regulations governing online searches and data access. Unauthorized access to sensitive or private information is strictly prohibited.
+Archived Visual Basic .NET coursework project for Windows. The form builds a Google search URL and opens it in the default browser. Google displays the results and receives the search terms.
 
-# Security and Privacy
-The tool prioritizes user security and privacy by adhering to strict data protection standards. It does not collect or store any user data beyond what is necessary for executing search queries.
+## Project files
+
+- `Advanced Search Google Tool.sln` opens the solution in Visual Studio.
+- `Advanced Search Google Tool.vbproj` targets .NET Framework 4.7.2.
+- `Advanced Search Google Tool.vb` contains the form's event handlers. The companion Designer file defines the controls.
+
+## Scope
+
+This archive documents a classroom exercise. The application does not display a results preview inside the form. Keep sensitive data out of search queries and use the tool only within an authorized scope.
